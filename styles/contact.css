@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.instrument {
+    font-family: Instrument Serif;
+    font-weight: 400;
+    font-size: 64px;
+}
+
+.manjari {
+    font-family: Manjari;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background-color: #FAFAFA;
+    font-family: "Noto Sans", sans-serif;
+    color: #000000;
+    font-size: 100%;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 3%;
+    margin-left: 3%;
+}
+
+.header > img {
+    margin-right: -78px;
+}
+
+nav {
+    flex: 1 0 100%;
+}
+
+.home{
+    height: 61px;
+    margin-right: 16px;
+}
+
+nav ul,
+nav ul div {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    align-items: center;
+}
+
+.cv-button-nav,
+nav a {
+    margin-right: 0 10px;
+    text-decoration: none;
+    font-size: 24px;
+    color: #000000;
+}
+
+.work {
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.cv-button-nav,
+nav ul div {
+    background-color: #EDEDED;
+    border: 1px solid #D6D6D6;
+    border-radius: 40px;
+    height: 60px;
+    width: 424px;
+}
+
+.cv-button-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 61px;
+    border-radius: 50%;
+    color: #000000;
+    font-family: Manjari;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-left: 26px;
+}
+
+.mobile {
+    display: none;
+}
+
+main {
+    text-align: left;
+    margin-top: 10%;
+    margin-left: 10%;
+    margin-bottom: 10%;
+}
+
+main h1 {
+    margin-bottom: 0px;
+}
+
+.button-row {
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    padding-top: 46.93px;
+    padding-bottom: 56.45px;
+}
+
+.cv-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 51.61px;
+    height: 51.61px;
+    border-radius: 50%;
+    background: #A4D4FF;
+    color: #000000;
+    font-family: Manjari;
+    font-weight: 700;
+    font-size: 22.71px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.cv-button,
+.email-button {
+    margin-right: 24.48px;
+}
+
+.linkedin-button img {
+    display: block;
+    width: 53px;
+    height: 53px;
+}
+
+.email-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 165px;
+    height: 55px;
+    border-radius: 92.9px;
+    background: #FFD83C;
+    color: #000000;
+    font-family: Manjari;
+    font-weight: 700;
+    font-size: 22.71px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: none;
+}
+
+footer {
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+}
+
+footer .instrument {
+    font-family: Instrument Serif;
+    font-weight: 400;
+    font-size: 351px;
+    text-align: center;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+}

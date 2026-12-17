@@ -1,0 +1,154 @@
+
+@media (max-width: 600px) {
+
+    .header {
+        margin-top: 3%;
+        margin-left: 0;
+    }
+
+    footer .instrument {
+        font-family: Instrument Serif;
+        font-weight: 400;
+        font-size: 25px;
+    }
+
+    main .instrument {
+        font-size: 38px;
+    }
+
+    main .manjari {
+        font-size: 12px;
+    }
+
+    .body-text {
+        width: 316px;
+        padding: 0;
+    }
+
+    .about-gallery {
+        margin: 3rem 0;
+    }
+
+    .about-images img {
+        width: 95.78px;
+        min-width: 95.78px;
+        margin: 0 2.5px;
+    }
+
+    footer .manjari {
+        font-family: Manjari;
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+    }
+
+    .grid {
+        justify-content: center;
+    }
+
+    .item {
+        width: 348px;
+        height: 348px;
+    }
+
+    nav {
+        flex: 0 0 70%;
+    }
+
+    .header {
+        justify-content: center;
+    }
+
+    nav ul div {
+        width: 198px;
+        height: 54px;
+    }
+
+    .home {
+        width: 53px;
+        margin-right: 6px;
+    }
+
+    .home img {
+        width: 53px;
+        margin-top: 6px;
+    }
+
+    .cv-button-nav {
+        width: 53px;
+        height: 53px;
+        font-size: 26px;
+        margin-left: 6px;
+    }
+
+    footer {
+        border: red;
+        height: 165px;
+        padding-top: 25px;
+        padding-left: 40px;
+    }
+
+    footer img {
+        width: 102px;
+    }
+
+    .button-row {
+        padding-top: 10px;
+        padding-bottom: 20px;
+    }
+
+    .cv-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: #A4D4FF;
+        color: #000000;
+        font-family: Manjari;
+        font-weight: 700;
+        font-size: 12.54px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        text-decoration: none;
+
+    }
+
+    .cv-button,
+    .email-button {
+        margin-right: 14.48px;
+    }
+
+    .linkedin-button img {
+        display: block;
+        width: 26px;
+        height: 26px;
+    }
+
+    .email-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 90px;
+        height: 26px;
+        border-radius: 92.9px;
+        background: #FFD83C;
+        color: #000000;
+        font-family: Manjari;
+        font-weight: 700;
+        font-size: 12.54px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        text-decoration: none;
+    }
+}
